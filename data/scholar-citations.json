@@ -1,27 +1,27 @@
 {
   "profile_id": "CbTdO6kAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=CbTdO6kAAAAJ&hl=en&pagesize=100",
-  "updated_at": "2026-11-09T16:21:32+00:00",
-  "total_citations": 299,
+  "updated_at": "2026-12-15T01:46:16+00:00",
+  "total_citations": 313,
   "publications": [
     {
       "title": "An improved K-means clustering algorithm towards an efficient data-driven modeling",
-      "citations": 163,
+      "citations": 171,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16092253532724314458"
     },
     {
       "title": "An efficient k-means clustering algorithm for analysing covid-19",
-      "citations": 45,
+      "citations": 46,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18152851350165435414"
     },
     {
       "title": "A machine learning approach for crop yield and disease prediction integrating soil nutrition and weather factors",
-      "citations": 28,
+      "citations": 30,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=255318623596644441"
     },
     {
       "title": "Agricultural recommendation system based on deep learning: A multivariate weather forecasting approach",
-      "citations": 21,
+      "citations": 23,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6410214510077081680"
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "title": "MultiFair: Multimodal Balanced Fairness-Aware Medical Classification with Dual-Level Gradient Modulation",
-      "citations": 1,
+      "citations": 2,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10218906862055143434"
     }
   ]
